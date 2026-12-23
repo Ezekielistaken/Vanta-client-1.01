@@ -1,0 +1,4 @@
+{"schemaVersion":1,"id":"vanta","version":"${version}","name":"Vanta Client","environment":"client",
+ "mixins":["vanta.mixins.json"],
+ "entrypoints":{"client":["dev.vanta.VantaClient"]},
+ "depends":{"fabricloader":">=0.18.1","minecraft":"1.21.11","java":">=21","fabric-api":"*"}}

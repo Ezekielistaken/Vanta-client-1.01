@@ -1,0 +1,2 @@
+{"required":true,"package":"dev.vanta.mixin","compatibilityLevel":"JAVA_21",
+ "client":["EntityMixin","PlayerEntityMixin","InteractionMixin"],"injectors":{"defaultRequire":1}}
